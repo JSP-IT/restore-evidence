@@ -1,6 +1,7 @@
 # Restore Evidence
 
 [![CI](https://github.com/JSP-IT/restore-evidence/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JSP-IT/restore-evidence/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/JSP-IT/restore-evidence)](https://github.com/JSP-IT/restore-evidence/releases)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 `restore-evidence` records the results of a backup restore test and checks the
