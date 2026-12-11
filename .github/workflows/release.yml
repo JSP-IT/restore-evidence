@@ -54,7 +54,9 @@ jobs:
         run: git checkout --detach "refs/tags/${TAG}"
       - uses: actions/setup-go@v7
         with:
-          go-version-file: go.mod
+          # Release binaries get the newest Go patch release with its security fixes; go.mod only sets the minimum.
+          go-version: "1.27.x"
+          check-latest: true
       - run: go vet ./...
       - run: go test ./...
 
@@ -103,7 +105,9 @@ jobs:
           ref: refs/tags/${{ inputs.tag }}
       - uses: actions/setup-go@v7
         with:
-          go-version-file: go.mod
+          # Release binaries get the newest Go patch release with its security fixes; go.mod only sets the minimum.
+          go-version: "1.27.x"
+          check-latest: true
       - name: Build archive
         env:
           GOOS: ${{ matrix.goos }}

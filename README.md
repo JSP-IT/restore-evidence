@@ -61,17 +61,18 @@ shasum -a 256 --ignore-missing -c checksums.txt      # macOS
 
 ```powershell
 # Windows: compare the output with the line for this file in checksums.txt
-(Get-FileHash .\restore-evidence_v0.1.0_windows_amd64.zip -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash .\restore-evidence_v0.1.1_windows_amd64.zip -Algorithm SHA256).Hash.ToLower()
 ```
 
 A checksum confirms the download matches the published `checksums.txt`. Both
 come from the same release page, so it detects corruption, not a compromised
 release.
 
-**With Go 1.26 or newer:**
+**With Go 1.26 or newer** (use the newest patch release of your Go version: the
+binary includes Go's standard library and its security fixes):
 
 ```sh
-go install github.com/JSP-IT/restore-evidence/cmd/restore-evidence@v0.1.0
+go install github.com/JSP-IT/restore-evidence/cmd/restore-evidence@v0.1.1
 ```
 
 Check the installation with `restore-evidence version`.
